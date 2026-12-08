@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Для самого дорогого мне человека</title>
+<meta name="claude:search" content="Романтический интерактивный сайт-признание: подарочная коробка, карточки-записки с признаниями, письмо с извинениями из мусорной корзины и финальная сцена с сердечками. Нежные пастельные цвета, рукописные шрифты, анимации.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div>
+<div id="dim"></div>
+
+<section class="scene on" id="s1">
+  <h1 class="hand">Для самого дорогого мне человека ❤️</h1>
+  <p class="sub">Я кое-что приготовил для тебя... Открой?</p>
+  <button id="box" aria-label="Открыть коробочку">
+    <div class="body"></div><div class="rib"></div><div class="lid"></div><div class="bow">🎀</div>
+  </button>
+  <div class="hint hand">нажми на коробочку</div>
+</section>
+
+<section class="scene" id="s2">
+  <h1 class="hand">Маленькие записки 💌</h1>
+  <p class="sub" style="margin:0">Открой каждую</p>
+  <div id="grid"></div>
+  <div id="prog"><div id="bar"></div></div>
+  <div class="hand" id="cnt" style="font-size:26px;margin-top:8px">0 из 10</div>
+</section>
+
+<div id="modal"><div id="note"><p id="txt"></p><div style="text-align:center"><button class="btn" id="close">Прочитала ❤️</button></div></div></div>
+
+<section class="scene" id="s3">
+  <p id="t3" class="hand" style="font-size:32px">Ой... Кажется, я чуть не выбросил кое-что важное...</p>
+  <div id="trash">🗑️<span class="face">:(</span><div id="paper" title="Нажми"></div></div>
+  <p id="t3b" class="hand">Нажми на письмо 👆</p>
+</section>
+
+<section class="scene" id="s4"><div id="sheet"></div></section>
+
+<section class="scene" id="s5">
+  <div class="glow"></div>
+  <p class="pr">Я не обещаю, что стану идеальным. Но я обещаю стараться становиться лучше. Ради себя, ради нас и ради того, чтобы ты была счастлива рядом со мной.</p>
+  <div class="big hand">Я ЛЮБЛЮ ТЕБЯ. ОЧЕНЬ. ❤️</div>
+  <button class="btn" id="hug">Обнять тебя 🥺</button>
+  <div id="hugtxt" class="hand">Представь, что сейчас я крепко-крепко тебя обнимаю.</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
